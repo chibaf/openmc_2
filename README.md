@@ -1,6 +1,6 @@
 # openmc_2
 
-## Linux:  
+## Installation - Linux:  
   
 Open a terminal, navigate to a directory where you want to run.  
 Download the msre-docker runscript, and run it:  
